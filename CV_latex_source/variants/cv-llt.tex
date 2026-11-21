@@ -10,6 +10,11 @@
 
 \documentclass[a4paper,skipsamekey,11pt,english]{curve}
 
+% Resolve shared files from repo root / sections/
+\makeatletter
+\def\input@path{{../}{../sections/}{../assets/}}
+\makeatother
+
 % Uncomment to enable Chinese; needs XeLaTeX
 % \usepackage{ctex}
 
@@ -76,7 +81,7 @@ Sw7 2DB}} \\
 
 \rightheader{~}
 \begin{fullonly}
-\photo[r]{photo}
+\graphicspath{{../assets/}}\photo[r]{photo}
 \photoscale{0.20}
 \end{fullonly}
 

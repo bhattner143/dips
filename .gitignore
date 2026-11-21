@@ -43,3 +43,16 @@ CV_latex_output/
 # Backup files
 *.bak
 *~
+
+# CV LaTeX build artefacts
+CV_latex_source/**/*.aux
+CV_latex_source/**/*.bbl
+CV_latex_source/**/*.bcf
+CV_latex_source/**/*.blg
+CV_latex_source/**/*.fdb_latexmk
+CV_latex_source/**/*.fls
+CV_latex_source/**/*.log
+CV_latex_source/**/*.out
+CV_latex_source/**/*.run.xml
+CV_latex_source/**/*.synctex.gz
+CV_latex_source.bak-*/

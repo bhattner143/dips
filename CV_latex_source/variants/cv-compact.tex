@@ -3,6 +3,11 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \documentclass[9pt,a4paper]{extarticle}
 
+% Resolve shared files from repo root / sections/
+\makeatletter
+\def\input@path{{../}{../sections/}{../assets/}}
+\makeatother
+
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 
@@ -120,5 +125,6 @@
 \makerubric{grants}
 \makerubric{academic}
 \makerubric{skills}
+\input{referee}
 
 \end{document}
