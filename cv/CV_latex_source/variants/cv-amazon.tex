@@ -1,0 +1,151 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Two-page Research Scientist CV (Google DeepMind / Academic - Robotics & AI)
+% Self-contained: no biblatex, no shared section files.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[10pt,a4paper]{article}
+
+% Resolve shared files from repo root / sections/
+\makeatletter
+\def\input@path{{../}{../sections/}{../assets/}}
+\makeatother
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[p,osf,swashQ]{cochineal}
+\usepackage[medium,bold]{cabin}
+\usepackage[varqu,varl,scale=0.9]{zi4}
+\usepackage[english]{babel}
+\usepackage[a4paper,margin=1.65cm,top=1.4cm,bottom=1.35cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+
+\definecolor{accent}{HTML}{1B365D}
+\hypersetup{colorlinks=true,allcolors=accent,breaklinks=true}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\large\bfseries\sffamily\color{accent}}{}{0pt}{}[\vspace{-0.45em}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{0.75em}{0.3em}
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=0.08em,topsep=0.12em,parsep=0pt}
+
+% \job{title}{org}{dates}
+\newcommand{\job}[3]{%
+  \vspace{0.3em}%
+  \noindent\begin{tabular*}{\linewidth}{@{}p{\dimexpr\linewidth-2.6cm\relax}@{\extracolsep{\fill}}r@{}}
+  \textbf{#1}, #2 & {\small\sffamily\mbox{#3}}
+  \end{tabular*}\par}
+\newcommand{\pub}[1]{\item #1}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\sffamily\color{accent} Dr. Dipankar Bhattacharya, Ph.D.}\\[0.25em]
+  {\bfseries Marie Sk\l{}odowska-Curie Fellow}, Dyson School of Design Engineering, Imperial College London\\[0.15em]
+  {\small Robot Learning $\,\cdot\,$ Dexterous \& Deformable Manipulation $\,\cdot\,$ Wearable Robotics \& Physical Human-AI Interaction}\\[0.2em]
+  {\small
+  London, UK $\,\cdot\,$ +44 7448 647 225 $\,\cdot\,$
+  \href{mailto:d.bhattacharya1@imperial.ac.uk}{d.bhattacharya1@imperial.ac.uk} $\,\cdot\,$
+  \href{mailto:dipankar22041988@gmail.com}{dipankar22041988@gmail.com}\\
+  \href{https://bhattner143.github.io/dips/}{bhattner143.github.io/dips} $\,\cdot\,$
+  \href{https://profiles.imperial.ac.uk/d.bhattacharya1/about}{Imperial Profile} $\,\cdot\,$
+  \href{https://scholar.google.com/citations?user=4BBRfsMAAAAJ\&hl=en}{Google Scholar} $\,\cdot\,$
+  \href{https://www.linkedin.com/in/dipankar-bhattacharya-phd-imperial}{LinkedIn} $\,\cdot\,$
+  \href{https://orcid.org/0000-0002-4737-9818}{ORCID}}
+\end{center}
+
+\section*{Summary}
+Robotics and embodied AI researcher with a Ph.D. in Mechatronics Engineering, 5+ years of postdoctoral and industry-facing R\&D at Imperial College London, TransGP (Hong Kong), HKU, and CUHK, and 3 years of prior faculty teaching experience.
+My work spans three core pillars: (1) \textbf{imitation and reinforcement learning for manipulation}, deploying policies for dual-arm deformable object handling and series-elastic cable robots from simulation (Isaac Sim, PyDrake) to real hardware;
+(2) \textbf{wearable hardware design and human motor modeling}, having designed and built the cup-and-ball rail testbed and an antagonistic cable-spring exosuit manipulator for joint stability and stiffness control; and
+(3) \textbf{data-driven dynamics and control}, combining sparse ML system identification with nonlinear MPC and iterative learning control.
+Currently PI on an EU Horizon Marie Sk\l{}odowska-Curie Fellowship (EUR~276k) at Imperial College London.
+
+\section*{Research \& Industry Experience}
+
+\job{Marie Sk\l{}odowska-Curie Postdoctoral Fellow}{Imperial College London, UK}{2025 -- Present}
+\textit{PI, CASREx: Cable-driven Arm Soft Reconfigurable Exoskeleton} (Horizon Europe Grant 101205678, EUR~276,187.92; Morph Lab).
+\begin{itemize}
+  \item \textbf{Cup-and-Ball Rail Testbed Design:} Designed and built the experimental cup-and-ball rail apparatus to investigate human motor learning, arm stiffening dynamics, and dynamic object control.
+  \item \textbf{Antagonistic Cable-Spring Exosuit Manipulator:} Developed a cable-driven elbow exosuit and co-contraction cable manipulator featuring an antagonistic cable-spring system to modulate joint stiffness, provide mechanical stability, and facilitate safe human-robot interaction.
+  \item \textbf{Safety-Filtered Imitation Learning:} Formulated a safety filtering framework for imitation learning (SFIL) on series-elastic cable arms under antagonistic co-contraction (submitted to \textit{IEEE RA-L}, 2026).
+  \item \textbf{Sim-to-Real RL Pipelines:} Built high-fidelity digital twins in NVIDIA Isaac Sim and PyDrake for reinforcement learning policy training and closed-loop sim-to-real transfer.
+  \item \textbf{Supervision \& Teaching:} Supervise two Year-3 MEng placement students on exosuit R\&D and co-supervise a PhD candidate (University of Auckland); GTA for DESE50012 Engineering Mathematics 2; delivered guest lecture on \textit{Robotics Simulation and Control using PyDrake} (DESE71002).
+\end{itemize}
+
+\job{Robotics and Physical AI Consultant}{Imperial Consultants (ICON), London, UK}{Dec 2026 -- Present}
+\textit{Dual-arm deformable fabric flattening and reorientation (industry consultancy).}
+\begin{itemize}
+  \item Designing a soft gripper together with camera tracking, digital twinning and imitation-learning protocols for coarse flatten-and-reorient of deformable fabrics on a dual-arm cell.
+  \item Supporting on-site integration and edge-error logging so the cloth-handling demonstrator runs reliably on the dual-arm cell.
+\end{itemize}
+
+\job{Senior Research Engineer -- Control Systems}{TransGP / HKU, Hong Kong}{2024 -- 2025}
+Mentor: Prof. Kazuhiro Kosuge, Center for Transformative Garment Production (TransGP). Concurrently \textbf{Visiting Research Associate}, Dept.\ of EEE, University of Hong Kong (HKU).
+\begin{itemize}
+  \item \textbf{Dual-Arm Imitation Learning \& Cloth Manipulation:} Led a multidisciplinary team developing physics-based cloth manipulation policies generated from imitation learning and 3D mesh perception for dual-arm fabric flattening, destacking, and pre-sewing handling.
+  \item \textbf{Multimodal Perception \& Control Testbeds:} Built and validated real-world bimanual robotic testbeds integrating visual servoing, global-local weighted point-cloud registration (ICP), edge/shape-aware deep segmentation networks, and tension control for stretchable fabrics.
+  \item \textbf{Deliverables \& Supervision:} Co-supervised three PhD students at HKU; work resulted in papers in \textit{IEEE/RSJ IROS 2026} (RTFF dual-arm flattening policy), \textit{IEEE RA-L 2025} (Oral Spotlight at ICRA 2026), \textit{IEEE T-ASE 2026}, and \textit{IEEE ICMA 2025}.
+\end{itemize}
+
+\job{Postdoctoral Fellow}{The Chinese University of Hong Kong (CUHK), Hong Kong}{2021 -- 2024}
+Supervisor: Prof. Darwin Lau. Modeling, learning control, and hardware design of cable-driven robotic systems.
+\begin{itemize}
+  \item \textbf{Iterative Learning \& Reactive Control:} Developed tri-space operational control combining iterative-learning control (ILC) with reactive force allocation for redundant multilink and hybrid cable-driven robots under interference constraints (\textit{IEEE T-CST}, 2023).
+  \item \textbf{Physics Simulator \& Cable Wrapping:} Formulated numerical kinematic and dynamic models of cable--object interference and wrapping (`GeoWrapSim-CDPR'), validated across simulation and physical hardware (\textit{Mech.\ Mach.\ Theory}, 2025).
+  \item \textbf{Dexterous Hands, Tactile Sensing \& Field Robotics:} Co-authored funded Hong Kong ITF grants on a \textit{Flexible Robotic Palm for Human Comforting Touching Sense} (2023) and a \textit{Hybrid Continuum Robot for Dexterous Manipulation} (2022); designed a cable-driven growing vine robot for ceiling inspection.
+  \item \textbf{Visiting Postdoctoral Fellow}, LS2N, \'Ecole Centrale de Nantes, France (Oct 2021 -- Jan 2022): Delivered hardware experiments on iterative-learning control of cable-driven parallel robots with Prof. St\'ephane Caro.
+\end{itemize}
+
+\job{Research Assistant \& Doctoral Researcher}{The University of Auckland, New Zealand}{2016 -- 2021}
+\begin{itemize}
+  \item \textbf{Sparse ML Dynamics Discovery \& Nonlinear MPC:} Developed sparse machine learning system identification (SINDyC) to discover nonlinear dynamic differential equations from sensor data (\textit{IEEE T-IE}, 2020) and deployed real-time nonlinear MPC on soft robotic hardware (\textit{IEEE T-IE}, 2021).
+  \item \textbf{Biomimetic Soft Robotics:} Designed and instrumented \textit{RoSE} (soft robotic esophagus with multimodal radial-force, manometry, and migration sensing; \textit{Soft Robotics}, 2021) and contributed to \textit{SoGut} (\textit{Soft Robotics}, 2021) for industry-funded medical device testing (BvW Holding, NZD 39k).
+\end{itemize}
+
+\job{Lecturer (Assistant Professor Grade-1)}{Galgotias University, India}{2013 -- 2016}
+\begin{itemize}
+  \item Designed and taught undergraduate and postgraduate courses including \textit{Neural Networks and Fuzzy Control}, \textit{Digital Control}, \textit{Advanced Control Systems}, and \textit{Digital Signal Processing}.
+\end{itemize}
+
+\section*{Education}
+\textbf{Ph.D., Mechatronics Engineering}, The University of Auckland, New Zealand (2016 -- 2021).
+\textit{Thesis: Robotic Soft Esophagus Design, Modelling, and Control.} Cited as foundational biomimetic motility work in \textit{Nature Communications} (2026).\\
+\textbf{M.Tech, Systems and Control}, Indian Institute of Technology (IIT Roorkee) (2011 -- 2013), GPA: 8.4/10.0. \textit{Relevance Vector Machine-based Nonlinear MPC} (simulation to hardware deployment; \textit{Int.\ J.\ Sustain.\ Energy}, 2015).\\
+\textbf{B.Tech, Electronics and Communication Engineering}, NERIST, India (2004 -- 2010), GPA: 9.1/10.0.
+
+\section*{Selected Publications}
+\small
+\begin{itemize}[itemsep=0.12em]
+  \pub{\textbf{D.~Bhattacharya}, ``SFIL: Safety Filtering for Imitation Learning on Series-Elastic Cable Arms under Co-Contraction,'' \textit{IEEE Robotics and Automation Letters (RA-L)}, 2026 (submitted).}
+  \pub{\textbf{D.~Bhattacharya}*, K.~Tang*, X.~Hang, F.~Tokuda, N.~Tien, K.~Kosuge, ``RTFF: Random-to-Target Fabric Flattening Policy Using Dual-Arm Manipulator,'' \textit{IEEE/RSJ Int.\ Conf.\ on Intelligent Robots and Systems (IROS)}, 2026 (*equal contribution; \href{https://bhattner143.github.io/dips/}{Code}).}
+  \pub{W.~Wang, \textbf{D.~Bhattacharya}, A.~Kobayashi, A.~Seino, F.~Tokuda, N.~C.~Tien, K.~Kosuge, ``Robotic Fabric Alignment System for Sewing Using Global-Local Weighted ICP,'' \textit{IEEE Trans.\ Automation Science and Engineering (T-ASE)}, 2026.}
+  \pub{B.~Jin*, A.~Kobayashi*, \textbf{D.~Bhattacharya}, A.~Seino, F.~Tokuda, N.~Tien, K.~Kosuge, ``Automated Straight-line Sewing of Stretchable Fabrics with Different Lengths,'' \textit{IEEE RA-L}, 2025 (\textbf{Oral Presentation Spotlight at IEEE ICRA 2026, Vienna}).}
+  \pub{W.~Dong, \textbf{D.~Bhattacharya}, A.~Kobayashi, et al., ``Precise Top-layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks,'' \textit{IEEE Int.\ Conf.\ on Mechatronics and Automation (ICMA)}, pp.\ 1343--1348, 2025.}
+  \pub{\textbf{D.~Bhattacharya}, T.~K.~Cheung, Y.~Wang, D.~Lau, ``Kinematic and Dynamic Modeling of Cable-Object Interference and Wrapping in Complex Geometrical-Shaped CDPRs,'' \textit{Mechanism and Machine Theory}, vol.\ 214, p.\ 106092, 2025 (\href{https://bhattner143.github.io/dips/}{Code}).}
+  \pub{\textbf{D.~Bhattacharya}, Y.~P.~Chan, S.~Shang, Y.~S.~Chan, Y.~Tan, D.~Lau, ``Tri-Space Operational Control of Redundant Multilink and Hybrid CDPRs Using an Iterative-Learning-based Reactive Approach,'' \textit{IEEE Trans.\ Control Systems Technology (T-CST)}, 2023 (\href{https://bhattner143.github.io/dips/}{Code}).}
+  \pub{\textbf{D.~Bhattacharya}, L.~K.~Cheng, W.~Xu, ``Nonlinear Model Predictive Control of a Robotic Soft Esophagus for Endoprosthetic Stent Testing,'' \textit{IEEE Trans.\ Industrial Electronics (T-IE)}, 2021 (\href{https://bhattner143.github.io/dips/}{Code \& Project Page}).}
+  \pub{\textbf{D.~Bhattacharya}, S.~Jesna, L.~K.~Cheng, W.~Xu, ``RoSE: A Robotic Soft Esophagus for Endoprosthetic Stent Testing,'' \textit{Soft Robotics}, 2021; and co-author on ``SoGut: A Soft Robotic Gastric Simulator,'' \textit{Soft Robotics}, 2021.}
+  \pub{\textbf{D.~Bhattacharya}, L.~K.~Cheng, W.~Xu, ``Sparse Machine Learning Discovery of Dynamic Differential Equation of an Esophageal Swallowing Robot,'' \textit{IEEE Trans.\ Industrial Electronics (T-IE)}, vol.\ 67, no.\ 6, pp.\ 4711--4720, 2020.}
+\end{itemize}
+\normalsize
+
+\section*{Technical Skills}
+\textbf{Robot Learning \& Control:} Imitation learning (LfD, safety filtering), reinforcement learning, sparse ML dynamics discovery (SINDyC), nonlinear MPC with learned dynamics, iterative-learning control (ILC), human motor stiffness modeling, visual servoing.\\
+\textbf{Perception \& Simulation:} 3D mesh-based deformable perception, point-cloud registration (ICP), deep edge/shape segmentation, NVIDIA Isaac Sim, PyDrake, LeRobot, OpenSim.\\
+\textbf{Programming \& Hardware:} Python, PyTorch, C/C++, ROS2, MATLAB/Simulink, LabVIEW, Linux, Git; dual-arm manipulators, wearable cable-driven exosuits with antagonistic cable-spring mechanisms, EMG \& multimodal force/tactile sensing, NVIDIA Jetson, myRIO, SOLIDWORKS, Onshape.
+
+\section*{Invited Talks, Grants, Awards \& Leadership}
+\begin{itemize}
+  \item \textbf{Invited Seminars:} University of Oxford HBL Research Seminar (Nov 2026), Harvard University Special Robotics Seminar \& Northeastern University Action Lab (\textit{``Learning How the Brain Controls Arm Stiffness to Build Smarter Assistive Devices''}, Sept 2026); Imperial College London (\textit{``Learning-based Fabric Manipulation with Mesh Perception and Visual Servoing''}, Jan 2026); World Robotics Conference, Beijing (\textit{``Fabric Modeling and Perception for Garment Manufacturing''}, Aug 2025).
+  \item \textbf{Competitive Grants:} PI, Horizon Europe MSCA Fellowship (EUR~276,188, 2025); Co-Investigator, Imperial Horizon Europe Connect Fund (\pounds7,830, SMART-MOLE, 2026); Co-author, HK ITF Grants on \textit{Flexible Robotic Palm for Human Touch} (2023) and \textit{Hybrid Continuum Robot for Dexterous Manipulation} (2022); BvW Industry Grant (NZD~39,000, 2018).
+  \item \textbf{Awards \& Distinctions:} Joint Nominee, Imperial DSDE 2026 Staff Awards (Community Award); Selected for European Talent Academy 2026 (Imperial, TU Munich, Politecnico di Milano); Nominee, Imperial ECRI Positive Research Environment Award (2026); Best Conference Paper Award, RiTA (2017); 99.12th Percentile in GATE India (Rank 1,211 / 137,853).
+  \item \textbf{Public Engagement \& Service:} Panelist and exhibitor at \textit{Imperial Lates: Robots} (Oct 2026), speaking on \textit{``What My Robot Taught Me About Being Human''} and running a ball-and-cup stand; Workshop Organizer at IEEE ICMA 2025; Organiser of Imperial Robotics Seminar (Aug 2026); Reviewer for \textit{IJRR}, \textit{IEEE T-ASE}, \textit{IEEE RA-L}, \textit{IEEE ICRA}, and \textit{ASME JMR}.
+\end{itemize}
+
+\end{document}

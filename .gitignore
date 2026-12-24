@@ -40,19 +40,21 @@ career_visualizations/
 latex_source/
 CV_latex_output/
 
-# Backup files
+# Backup & temp files
 *.bak
 *~
+.tmp_*
 
 # CV LaTeX build artefacts
-CV_latex_source/**/*.aux
-CV_latex_source/**/*.bbl
-CV_latex_source/**/*.bcf
-CV_latex_source/**/*.blg
-CV_latex_source/**/*.fdb_latexmk
-CV_latex_source/**/*.fls
-CV_latex_source/**/*.log
-CV_latex_source/**/*.out
-CV_latex_source/**/*.run.xml
-CV_latex_source/**/*.synctex.gz
+cv/CV_latex_source/**/*.aux
+cv/CV_latex_source/**/*.bbl
+cv/CV_latex_source/**/*.bcf
+cv/CV_latex_source/**/*.blg
+cv/CV_latex_source/**/*.fdb_latexmk
+cv/CV_latex_source/**/*.fls
+cv/CV_latex_source/**/*.log
+cv/CV_latex_source/**/*.out
+cv/CV_latex_source/**/*.run.xml
+cv/CV_latex_source/**/*.synctex.gz
+cv/CV_latex_source.bak-*/
 CV_latex_source.bak-*/

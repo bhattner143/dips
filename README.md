@@ -1,102 +1,41 @@
-# Dr. Dipankar Bhattacharya - Personal Website
+# Dr. Dipankar Bhattacharya — Robotics & Embodied AI Portfolio
 
-This repository contains the personal academic website for Dr. Dipankar Bhattacharya, featuring research work, publications, grants, teaching experience, and career milestones.
+Live site: **https://bhattner143.github.io/dips/**
 
-## Features
+## Directory Structure
 
-- **News Feed**: Chronological display of career milestones, publications, awards, and activities
-- **Filtering**: Filter content by year (2004-2025) and category (Awards, Career, Grants, Teaching, Publication, Talk, Work, Xtras)
-- **Responsive Design**: Mobile-friendly layout
-- **Professional Profile**: Complete academic and professional information
-
-## Deployment to GitHub Pages
-
-Follow these steps to deploy your website:
-
-### 1. Accept Xcode License (Required for macOS)
-
-Before using git, you need to accept the Xcode license:
-
-```bash
-sudo xcodebuild -license accept
 ```
-
-Enter your admin password when prompted.
-
-### 2. Initialize Git Repository
-
-```bash
-cd /Volumes/Data/dips
-git init
+dips/
+├── index.html                  # Default website (Senior Robotics & Embodied AI Portfolio)
+├── narrative-cv.html           # Interactive Narrative CV (with Mermaid career diagrams)
+├── README.md                   # Repository guide
+│
+├── assets/
+│   ├── css/
+│   │   ├── senior-robotics.css # Active website stylesheet (Light & Dark themes)
+│   │   └── legacy-styles.css   # Stylesheet for the preserved legacy website
+│   ├── js/
+│   │   ├── senior-robotics.js  # Active website interactivity (filters, BibTeX, lightbox)
+│   │   ├── blog.js             # Photo-essay dispatches & galleries
+│   │   └── legacy-script.js    # Script for the preserved legacy website
+│   └── media/
+│       ├── profile/            # Profile portrait
+│       ├── logos/              # Institutional & conference logos (by organisation)
+│       ├── publications/       # Publication figures, GIFs & diagrams
+│       ├── posters/            # Conference posters (PDF / SVG / JPG / PNG)
+│       ├── career-roadmap/     # Career roadmap visuals
+│       ├── talks/              # Invited talks (`invited/`) & hosted seminars (`hosted/`)
+│       ├── group-photos/       # Research group & thesis defense photos
+│       ├── conferences/        # Conference photos (BioMouth, DoF, RiTA)
+│       ├── experiments/        # Hospital & lab experiment photos (SoGut)
+│       └── dispatches/         # Event photo/video galleries (ETA, IROS, Imperial Lates, NVIDIA, WRC, ICRA)
+│
+├── cv/
+│   ├── CV_latex_source/        # Master LaTeX CV sources & compiled PDFs (`output/`)
+│   ├── CV_fellowship/          # Fellowship CV variant
+│   └── _CV__Dipankar/          # Overleaf / simple CV variant
+│
+├── papers/                     # Local publication PDFs & preprints
+├── legacy-website/             # Preserved previous website (`index-legacy.html`) & drafts
+└── docs/                       # Supporting notes, comparisons & progress records
 ```
-
-### 3. Add All Files
-
-```bash
-git add .
-```
-
-### 4. Create Initial Commit
-
-```bash
-git commit -m "Initial commit: Personal academic website"
-```
-
-### 5. Add Remote Repository
-
-```bash
-git remote add origin https://github.com/bhattner143/dips.git
-```
-
-### 6. Push to GitHub
-
-```bash
-git branch -M main
-git push -u origin main
-```
-
-### 7. Enable GitHub Pages
-
-1. Go to your repository on GitHub: https://github.com/bhattner143/dips
-2. Click on "Settings" in the repository menu
-3. Scroll down to "Pages" in the left sidebar
-4. Under "Source", select "main" branch
-5. Click "Save"
-6. Your website will be published at: https://bhattner143.github.io/dips/
-
-## Updating the Website
-
-After making changes to your files:
-
-```bash
-git add .
-git commit -m "Description of your changes"
-git push
-```
-
-The website will automatically update within a few minutes.
-
-## Structure
-
-- `index.html` - Main homepage with profile and news feed
-- `styles.css` - Website styling
-- `script.js` - Filter functionality for news posts
-- `posts-loader.js` - Loads content from separate HTML files
-- `posts/` - Additional content pages (publications, grants, work)
-- `Photo_profile/` - Profile images
-- `Photo_group/` - Group and event photos
-- `Images_publication/` - Publication-related images
-- `images_conf/` - Conference images
-- `Imperial/`, `HKU/` - Institution logos
-- `CV_latex_source/` - LaTeX CV source files
-
-## Contact
-
-**Dr. Dipankar Bhattacharya, Ph.D.**  
-Marie Skłodowska-Curie Fellow  
-Dyson School, Imperial College London, UK  
-Email: d.bhattacharya1@imperial.ac.uk
-
-## License
-
-© 2026 Dr. Dipankar Bhattacharya. All rights reserved.

@@ -1,0 +1,98 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=20mm,right=20mm,top=19mm,bottom=18mm,headsep=5mm,footskip=8mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{31,58,95}
+
+\setstretch{1.04}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+
+\titleformat{\section}{\fontsize{11.5}{14}\selectfont\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6.5pt}{1.5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{gray}Dr Dipankar Bhattacharya}
+\fancyhead[R]{\footnotesize\color{gray}Research Statement}
+\fancyfoot[C]{\footnotesize\color{gray}\thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\fontsize{10}{12.1}\selectfont
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\thispagestyle{empty}
+
+{\fontsize{15}{18}\selectfont\bfseries\color{accent}Research Statement}\par
+\vspace{1pt}
+{\bfseries Dr Dipankar Bhattacharya}\par
+{\small Marie Sk\l{}odowska-Curie Fellow, Dyson School of Design Engineering, Imperial College London}\par
+\vspace{-6pt}
+{\color{accent}\rule{\linewidth}{0.6pt}}
+\vspace{-8pt}
+
+\section*{Research vision}
+My research combines nonlinear dynamics, physical information, learning-based control, soft and cable-driven mechanics, and bio-inspired joint compliance to understand how the brain and physical body interact to learn complex skills. Modern robotics and artificial intelligence treat motor control largely as trajectory generation, yet biological learners actively tune joint stiffness and damping through muscle co-contraction before and during movement. Rather than serving merely as a stability crutch, I hypothesise that bodily stiffening acts as a physical curriculum that filters out fast, high-frequency perturbations so the nervous system can master slow dominant task dynamics first and progressively release compliance as skill matures.
+
+My long-term vision at the University of Sydney is to establish a world-leading Physical and Embodied AI Laboratory that decodes these biological tuning principles and embeds them into stiffness-coaching wearable exosuits and deformable-object manipulators. Directly advancing the Faculty of Engineering priorities to \emph{Leverage, Understand, and Build AI}, my work pairs physical hardware with cross-validated digital twins in NVIDIA Isaac Sim and PyDrake to recover interpretable human motor objectives (\emph{Understand AI}), synthesise safety-filtered reinforcement and imitation learning controllers (\emph{Build AI}), and deploy intelligent wearable and manufacturing systems in the real world (\emph{Leverage AI}).
+
+\section*{Significant research contributions}
+Across my career at the University of Auckland, CUHK, TransGP and HKU, and Imperial College London, each stage of my research was deliberately built as a layer upon the previous one to bridge the gap between physical mechanics and embodied intelligence. My work appears in premier venues including \emph{Soft Robotics}, \emph{IEEE TCST}, \emph{IEEE TIE}, \emph{IEEE T-ASE}, \emph{IEEE RA-L}, \emph{Mechanism and Machine Theory}, and \emph{IEEE/RSJ IROS}, alongside open-source toolboxes and invited talks at the University of Oxford, Harvard University, Northeastern University, and the World Robotics Conference.
+
+\textbf{Layer 1. Soft continuum biomechanics and data-driven nonlinear control.} My PhD at the University of Auckland established my foundation in physical organ modelling and nonlinear control. I designed RoSE, a pneumatic soft robotic esophagus for repeatable in vitro stent radial-force, migration, and manometry testing~[1] (funded by BvW Holding, and cited as foundational biomimetic motility work in \emph{Nature Communications}, 2026), and co-developed the SoGut soft robotic gastric simulator~[2]. Because soft continuum bodies resist analytical modelling, I pioneered sparse machine learning discovery of governing differential equations~[3] and nonlinear model predictive control on hardware~[4] (cited in \emph{Annual Reviews in Control}), along with AI trajectory generation~[5] (Best Paper Award, RITA).
+
+\textbf{Layer 2. Cable-driven actuation and morphological wrapping mechanics.} Moving from internal organs to musculoskeletal assistance required tendon-like cable actuation capable of operating around complex body geometries. As a Postdoctoral Fellow at CUHK and Visiting Fellow at \'{E}cole Centrale de Nantes, I formulated kinematic and dynamic models for cable-object interference and wrapping around complex links, releasing the open-source \texttt{GeoWrapSim-CDPR} simulator~[6]. To control redundant multilink and hybrid cable robots under strict tension and interference limits, I developed a tri-space reactive and iterative-learning control framework~[7].
+
+\textbf{Layer 3. Sim-to-real embodied AI and deformable object manipulation.} To scale model-based control to high-dimensional deformable interactions, as Senior Research Engineer at TransGP and Visiting Research Associate at HKU with Prof.\ Kazuhiro Kosuge, I integrated digital-twin perception with robot learning. We trained Graph Attention Networks on synthetic mesh data to estimate fabric states inside transformer-based imitation learning policies on dual-arm robots. This produced equal-first-author papers on random-to-target fabric flattening~[8] and automated stretchable-fabric sewing~[9] (selected for Oral Presentation spotlight at \emph{IEEE ICRA 2026}), alongside global-local weighted ICP fabric alignment~[10] and deep edge-aware fabric destacking~[11].
+
+\textbf{Layer 4. Human-in-the-loop stiffness tuning and safe physical intelligence.} As sole Principal Investigator of the Horizon Europe Marie Sk\l{}odowska-Curie Fellowship CASREx (EUR~276,188) at Imperial College London with Prof.\ Thrishantha Nanayakkara, I united my backgrounds in soft compliance, antagonistic cable actuation, and robot learning to study how the brain interacts with bodily mechanics. I built an antagonistic cable-driven elbow exosuit, a planar co-contraction manipulator, and an instrumented cup-and-ball rail paired with Isaac Sim and PyDrake digital twins, and formulated Safety Filtering for Imitation Learning (SFIL) on series-elastic cable arms under co-contraction~[12].
+
+\section*{Future research agenda and foundation as PI}
+Building on this four-layer foundation and my existing experimental hardware, my five-year research agenda at the University of Sydney will branch into three interconnected directions embedded within the School of Aerospace, Mechanical and Mechatronic Engineering (AMME), the School of Biomedical Engineering, the Australian Centre for Field Robotics (ACFR), and the Sydney Biomedical Accelerator (SBA).
+
+\textbf{Direction 1. Physical Information and Stiffness-Coaching Wearable Robotics.} Stroke survivors frequently retain residual limb motion but suffer from abnormal muscle co-activation and impaired stiffness regulation, yet conventional rehabilitation robots only push the limb along trajectories. Using my motorised cup-and-ball testbed, surface EMG sensing, and maximum-entropy inverse optimal control, my group will recover the hidden objective rules by which humans modulate joint impedance during motor learning. We will embed these rules into lightweight textile cable exosuits (under 300~g) that deliver subtle pretension cues without moving the limb, establishing a new rehabilitation and surgical-training paradigm that coaches bodily tuning for long-term motor retention, in collaboration with biomechatronics and neuro-rehabilitation researchers in the School of Biomedical Engineering and SBA.
+
+\textbf{Direction 2. Cross-Validated Digital Twins and Safe Sim-to-Real Motor Learning.} Human biomechanical and clinical data are scarce, noisy, and expensive to collect. My group will develop a dual-simulator framework that cross-checks analytical multibody dynamics in PyDrake against GPU-accelerated physics in NVIDIA Isaac Sim. By calibrating simulator mismatch from compact hardware trials and embedding control barrier safety filters~[12], we will enable rapid, provably safe reinforcement and imitation learning for human-robot physical interaction, connecting directly with control and field-robotics researchers in AMME and ACFR.
+
+\textbf{Direction 3. Morphological Control of Deformable Biological and Industrial Systems.} Extending my cable-wrapping mechanics~[6, 7] and Graph Attention Network deformable perception~[8, 9, 10], we will investigate how variable-stiffness continuum and dual-arm robots can exploit environmental contact and morphological compliance to manipulate fragile biological tissues, medical implants, and composite textiles in unstructured settings.
+
+\section*{Translation and social impact}
+My research programme is designed for direct clinical, industrial, and societal translation. In medical technology, my industry-funded RoSE simulator~[1] provided BvW Holding with repeatable pre-clinical stent migration testing, reducing reliance on animal trials, while my cue-only exosuit programme provides a low-cost, wearable pathway for community-based stroke rehabilitation and robotic surgical training. In manufacturing, the dual-arm sewing and destacking testbeds I built at TransGP~[8, 9, 10, 11] demonstrate practical automation for labour-intensive soft-material handling. Selected for the 2026 European Talent Academy (Imperial, TU Munich, Politecnico di Milano), I also co-developed the \emph{SMART-MOLES} autonomous robotic soil-restoration concept for wildfire recovery. I champion open science by releasing open code with my flagship papers~[1, 3, 4, 6, 8, 12] and engage the public through interactive tremor-assistance exhibits at \emph{Imperial Lates} (2026).
+
+\section*{External research support and programme development}
+I have a strong track record of securing competitive international and industry funding, including sole PI of a Horizon Europe Marie Sk\l{}odowska-Curie Fellowship (EUR~276,188), PI on a BvW Holding industry grant (NZD~39,000), Riddet Institute awards, an Imperial ECRI Community Fund grant, and co-author of two Hong Kong Innovation and Technology Fund grants (PRP 2023 on flexible robotic palms and RTH-ITF 2022 on hybrid cable-driven continuum robots). At the University of Sydney, I will align each research direction with Australia's funding landscape. For Direction~2 and Direction~3 (fundamental physical AI, safe control, and deformable manipulation), I will target \textbf{ARC Discovery Projects} in Years~1 and~2 and \textbf{ARC Linkage Projects} with automation and med-tech industry partners in Years~2 to~4. For Direction~1 (wearable stiffness coaching and post-stroke translation), partnering with clinicians at the Sydney Biomedical Accelerator, I will apply for the \textbf{NSW Health Medical Devices Fund}, \textbf{NHMRC Ideas Grants}, and \textbf{Medical Research Future Fund (MRFF)} schemes. At 5.5 years post-PhD, I sit squarely in the eligibility window to target an \textbf{ARC Future Fellowship (Level~1)} in Years~2 to~4 to scale my laboratory, alongside Horizon Europe international collaborations with my established networks at Imperial, King's College London, CUHK, HKU, TU Munich, and Politecnico di Milano.
+
+\section*{Contribution to the Schools and the University of Sydney}
+Joining the University of Sydney, my goal is to provide academic leadership in Physical and Embodied AI across both \textbf{AMME} and the \textbf{School of Biomedical Engineering}. I will bridge AMME's strengths in mechatronics, nonlinear control, and field robotics (ACFR) with Biomedical Engineering's strengths in biosignal processing, biomechatronics, and clinical translation (SBA). Having mentored three PhD students at HKU to publications in \emph{IEEE T-ASE}, \emph{IEEE RA-L}, and \emph{IROS 2026}~[8, 9, 10], co-supervised a PhD candidate at Auckland, supervised MEng and BEng placement researchers at Imperial and CUHK, and received a 2026 nomination for Imperial's \emph{Creating a Positive Research Environment Award}, I will build a diverse, collegiate, and hardware-rich group that attracts top PhD scholars and delivers research-led teaching across both schools.
+
+\vspace{4pt}
+{\color{accent}\rule{\linewidth}{0.4pt}}\par
+\vspace{0pt}
+{\scriptsize\setstretch{1.0}\setlength{\parskip}{1pt}
+\textbf{\color{accent}Selected Publications by the Candidate}\quad
+[1]~D.~Bhattacharya, S.~J.~V.~Ali, L.~K.~Cheng and W.~Xu, `RoSE: A robotic soft esophagus for endoprosthetic stent testing', \emph{Soft Robotics}, 8(4):397--415, 2021 (cited in \emph{Nature Communications}, 2026).
+[2]~Y.~Dang, Y.~Liu, R.~Hashem, D.~Bhattacharya \emph{et al.}, `SoGut: A soft robotic gastric simulator', \emph{Soft Robotics}, 8(3):273--283, 2021.
+[3]~D.~Bhattacharya, L.~K.~Cheng and W.~Xu, `Sparse machine learning discovery of dynamic differential equation of an esophageal swallowing robot', \emph{IEEE TIE}, 67(6):4711--4720, 2020.
+[4]~D.~Bhattacharya, R.~Hashem, L.~K.~Cheng and W.~Xu, `Nonlinear model predictive control of a robotic soft esophagus', \emph{IEEE TIE}, 69(10):10363--10373, 2021 (cited in \emph{Annual Reviews in Control}).
+[5]~D.~Bhattacharya, L.~K.~Cheng, S.~Dirven and W.~Xu, `AI approach to the trajectory generation and dynamics of a soft robotic swallowing simulator', \emph{Springer / RITA}, pp.~3--16, 2019 (Best Paper Award).
+[6]~D.~Bhattacharya, T.~K.~Cheung, Y.~Wang and D.~Lau, `Kinematic and dynamic modeling of cable-object interference and wrapping in complex geometrical-shaped CDPRs', \emph{Mechanism and Machine Theory}, 214:106092, 2025.
+[7]~D.~Bhattacharya \emph{et al.}, `Tri-space operational control of redundant multilink and hybrid CDPRs using an iterative-learning-based reactive approach', \emph{IEEE TCST}, 31(6):2465--2483, 2023.
+[8]~D.~Bhattacharya*, K.~Tang* \emph{et al.}, `RTFF: Random-to-target fabric flattening policy using dual-arm manipulator', \emph{IEEE/RSJ IROS}, 2026.
+[9]~B.~Jin*, A.~Kobayashi*, D.~Bhattacharya \emph{et al.}, `Automated straight-line sewing of stretchable fabrics with different lengths', \emph{IEEE RA-L}, 2025 (ICRA 2026 Oral).
+[10]~W.~Dong, D.~Bhattacharya \emph{et al.}, `Robotic fabric alignment system for sewing using global-local weighted ICP', \emph{IEEE T-ASE}, 2026.
+[11]~W.~Dong, D.~Bhattacharya \emph{et al.}, `Precise top-layer fabric segmentation for fabric destacking with edge- and shape-aware deep networks', \emph{IEEE ICMA}, pp.~1343--1348, 2025.
+[12]~D.~Bhattacharya, `SFIL: Safety filtering for imitation learning on series-elastic cable arms under co-contraction', \emph{IEEE RA-L}, submitted, 2026.\par}
+
+\end{document}

@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=20mm,right=20mm,top=19mm,bottom=18mm,headsep=5mm,footskip=8mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{31,58,95}
+
+\setstretch{1.04}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+
+\titleformat{\section}{\fontsize{11.5}{14}\selectfont\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6.5pt}{1.5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{gray}Dr Dipankar Bhattacharya}
+\fancyhead[R]{\footnotesize\color{gray}Teaching Statement}
+\fancyfoot[C]{\footnotesize\color{gray}\thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\fontsize{10}{12.1}\selectfont
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\thispagestyle{empty}
+
+{\fontsize{15}{18}\selectfont\bfseries\color{accent}Teaching Statement}\par
+\vspace{1pt}
+{\bfseries Dr Dipankar Bhattacharya}\par
+{\small Marie Sk\l{}odowska-Curie Fellow, Dyson School of Design Engineering, Imperial College London}\par
+\vspace{-6pt}
+{\color{accent}\rule{\linewidth}{0.6pt}}
+\vspace{-8pt}
+
+\section*{Teaching philosophy}
+I teach engineers to move confidently between a \textbf{mathematical model} and the \textbf{physical system} it describes. A successful student writes the equations, builds the simulation, tests it on hardware and can explain why the three disagree. At the start of my career as an educator, my philosophy is grounded in \textbf{constructivism}: students grasp abstract concepts faster when they first experience and internalise them through \textbf{physical and geometric intuition} before moving to formal equations. I want students to see and feel an idea before they write the theorem, and to be able to sketch it again a year later.
+
+This approach also draws on my research into how people learn motor skills. Novices often co-contract opposing muscles to stiffen the arm, reducing degrees of freedom while they learn the main dynamics of a task. As they gain skill, they relax and exploit those degrees of freedom. I structure engineering courses in the same way: \textbf{physical intuition and guided structure} come first, and mathematical generality and open-ended design follow.
+
+\section*{Teaching practice and active learning}
+My teaching to date covers foundational tutorials, laboratory classes, guest lecturing and project supervision across \textbf{four university systems}. At Galgotias University, I was \textbf{sole lecturer for nine control, signals and electronics units}, with classes of about sixty undergraduates and twenty postgraduates. As a postdoctoral fellow at CUHK, I taught \textbf{MAEG5090 Topics in Robotics} to about fifty MSc and MPhil students, and I have been a graduate teaching assistant on four design, mechatronics and computation units at the University of Auckland and on \textbf{DESE50012 Engineering Mathematics 2} at Imperial College London.
+
+In DESE50012 Engineering Mathematics 2 at Imperial, I found that students could compute the rank, column space and null space of a matrix mechanically without seeing why those numbers matter in engineering. Rather than focusing on theorems, I teach \textbf{linear algebra geometrically and physically}. To make the subspaces tangible, I keep my fingertip fixed on the blackboard and move my elbow and shoulder: students immediately see that the combinations of joint velocities that keep the fingertip velocity at zero form the null space. From that posture, I show that a full-rank Jacobian means the column space spans the board so the fingertip can generate velocity in any direction to reach a target. As I straighten my elbow into a singularity, the column space collapses to a single line (dimension one) and the matrix becomes rank-deficient. Pairing that physical demonstration with geometric sketches of vector spans and grid transformations turns a dry calculation into an idea students retain.
+
+The same \textbf{predict--experience--reflect} cycle guides my laboratory and simulation teaching. Novices learn more from worked examples than from open problems~[1], and support works best when it is gradually withdrawn as learners gain confidence~[2]. In my control units at Galgotias, I began each topic with a first-order system solved by hand, moved to second-order systems, and then asked students to place poles in simulation and predict the step response before running it. Testing analytical predictions against physical behaviour improves learning and reduces failure rates compared with lectures alone~[3, 4]. In my guest lecture on simulation and control with \textbf{PyDrake} for DESE71002 Robotics Research Projects at Imperial, I centred the session on a working multibody model that students modified and tested, using the gap between analytical prediction, simulation and hardware behaviour as the teaching moment. In control and signal processing, I likewise sketch Bode plots and block diagrams by hand before writing code. While I now use AI tools to generate interactive animations, the rule is unchanged---\textbf{draw and feel the mechanism before coding it}. Having studied and taught in four education systems, I expect students to arrive with very different preparation. I provide notes, recorded walkthroughs and runnable notebooks so that each student has more than one way into the material, and I set short, low-stakes checks early in each unit so that gaps in prior knowledge appear before they become problems.
+
+\section*{Assessment and feedback}
+Following the principle of \textbf{constructive alignment}~[5], I write each learning outcome as something a student can demonstrate, such as `tune a controller for a cable-driven joint and justify the gains against a stability margin', and design the activities and assessment so that both require that same performance. For generative AI, my approach separates \textbf{secure assessment} from \textbf{open tasks}, following the \textbf{two-lane model} developed at the University of Sydney~[6]. Secure assessment uses live demonstrations and short oral examinations in which students explain their own designs. In open tasks, I expect and support the use of AI to draft code, build simulations or summarise literature, provided that students check each output against physics, unit tests and measured data, and explain how they used the tool. I treat a \textbf{digital twin} in my own research the same way, as a hypothesis that needs to be tested.
+
+Feedback should run both ways and give students a clear next step~[7]. Helping teams debug their robots in MECHENG~706 at Auckland taught me that a good question often helps more than a direct answer. Mid-semester, I collect short anonymous feedback and tell the class what I will change in response.
+
+\section*{Supervision and mentoring}
+I approach supervision as \textbf{need-driven teaching} in which the student owns a real research question and learns theoretical tools as the project demands them. At Imperial, I was \textbf{Assistant Supervisor} for two Year~3 MEng placement students in exosuit research and development (April to September 2026), agreeing their first weekly milestones together before handing over full ownership, and I \textbf{co-supervise a PhD candidate} at the University of Auckland. At the University of Hong Kong, I mentored \textbf{three PhD students} in fabric robotics whose work led to papers on vision-based fabric alignment (\textbf{IEEE T-ASE}), automated sewing (\textbf{IEEE RA-L}, 2025) and dual-arm fabric flattening (\textbf{IROS 2026}). At CUHK, I supervised a Year~4 BEng placement student on a cable-driven vine robot for ceiling inspection, and I mentor a pre-college student in CAD, mechanical design and research skills. I have also volunteered in children's education with India's National Service Scheme and presented robotics at a Dyson School seminar (2026) and an IEEE ICMA workshop (2025).
+
+%% Position-specific section: rewrite for each application.
+\section*{Contribution to the School}
+Drawing on my background in mechatronics, control, signals, robotics and human motor control, I can teach core units across both the \textbf{School of Aerospace, Mechanical and Mechatronic Engineering (AMME)} and the \textbf{School of Biomedical Engineering}. In AMME, I can teach or co-teach \textbf{AMME3500 System Dynamics and Control}, \textbf{AMME5520 Advanced Control and Optimisation}, AMME2500 Engineering Dynamics, \textbf{MTRX5700 Experimental Robotics}, MTRX2700 Mechatronics~2, MTRX3700 Mechatronics~3 and MECH5720 Sensors and Signals. In Biomedical Engineering, I can teach \textbf{BMET5790 Introduction to Biomechatronics}, \textbf{BMET5953 Rehabilitation Engineering}, BMET2922 Computational Analysis for Biomedical Signals and BMET3997 Physiological Signal Sensing and Processing, and contribute to BMET2400 Biomechanical Design and BMET5934 Biomedical Machine Learning. I am also keen to supervise AMME4010, AMME5010 and BMET4010 Major Industrial Projects and honours theses. My research supplies authentic laboratory material for both schools: in one laboratory activity I would introduce, students grip a cable-driven manipulator while recording their own EMG, predict how arm impedance changes during learning, and compare their measurements against a multibody biomechanical model.
+
+I also propose a \textbf{cross-school postgraduate elective}, \emph{Digital Twins and Learning-Based Control for Wearable and Compliant Robots}, in which students model a cable-driven exosuit or manipulator in PyDrake or NVIDIA Isaac Sim, train a controller by imitation or reinforcement learning, and validate it safely on hardware. This unit builds on both schools' core sequences by integrating the dynamics, mechatronics and control of AMME3500, MTRX3700 and BMET5790 with the sensing and biosignal processing of MECH5720, BMET2922 and BMET3997 into physics-informed simulation and closed-loop control. At the postgraduate level, it complements AMME5520, MTRX5700, BMET5953 and BMET5934 by connecting machine learning to multibody dynamics and safe human--robot interaction. Sitting across the Robotics and Intelligent Systems major, the Mechatronics and Biomedical Devices specialisations, the \textbf{Australian Centre for Field Robotics (ACFR)} and the \textbf{Sydney Biomedical Accelerator}, the unit would prepare engineers to deploy AI safely in physical systems. I would also complete the University's \textbf{Graduate Certificate in Educational Studies (Higher Education)}.
+
+Across these settings, I aim to develop engineers who can write the model, build the machine and explain why the two disagree, who see an idea before they formalise it, and who treat an AI output, like a digital twin, as a hypothesis to be tested.
+
+\vspace{4pt}
+{\color{accent}\rule{\linewidth}{0.4pt}}\par
+\vspace{0pt}
+{\scriptsize\setstretch{1.0}\setlength{\parskip}{1pt}
+\textbf{\color{accent}References}\quad
+[1]~J.~Sweller, `Cognitive load during problem solving: effects on learning', \emph{Cognitive Science}, 12(2):257--285, 1988.
+[2]~D.~Wood, J.~S.~Bruner and G.~Ross, `The role of tutoring in problem solving', \emph{J.\ Child Psychology and Psychiatry}, 17(2):89--100, 1976.
+[3]~S.~Freeman \emph{et al.}, `Active learning increases student performance in science, engineering, and mathematics', \emph{PNAS}, 111(23):8410--8415, 2014.
+[4]~J.~E.~Mills and D.~F.~Treagust, `Engineering education: is problem-based or project-based learning the answer?', \emph{Australasian J.\ Engineering Education}, 3(2):2--16, 2003.
+[5]~J.~Biggs, `Enhancing teaching through constructive alignment', \emph{Higher Education}, 32(3):347--364, 1996.
+[6]~A.~Bridgeman, R.~Weeks and D.~Liu, `Aligning our assessments to the age of generative AI', \emph{Teaching@Sydney}, The University of Sydney, 2024.
+[7]~J.~Hattie and H.~Timperley, `The power of feedback', \emph{Review of Educational Research}, 77(1):81--112, 2007.\par}
+
+\end{document}

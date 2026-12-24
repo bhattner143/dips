@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=17mm,right=17mm,top=14mm,bottom=13.5mm,headsep=4mm,footskip=6mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{31,58,95}
+
+\setstretch{1.0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.8pt}
+
+\titleformat{\section}{\fontsize{11}{13}\selectfont\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{3.5pt}{0.5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{gray}Dr Dipankar Bhattacharya}
+\fancyhead[R]{\footnotesize\color{gray}Research Statement, University of Sydney}
+\fancyfoot[C]{\footnotesize\color{gray}\thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\fontsize{10}{11.75}\selectfont
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\thispagestyle{empty}
+
+{\fontsize{15}{18}\selectfont\bfseries\color{accent}Research Statement}\par
+\vspace{1pt}
+{\bfseries Dr Dipankar Bhattacharya}, {\small Marie Sk\l{}odowska-Curie Fellow, Imperial College London}\par
+\vspace{-6pt}
+{\color{accent}\rule{\linewidth}{0.6pt}}
+\vspace{-8pt}
+
+% \section*{Research vision}
+% My research asks how the brain and the body work together to learn a physical skill, and how robots and wearable devices can learn in the same way. Robots and AI systems usually treat movement as a problem of generating trajectories. People learn differently. Picture a novice carrying a cup of liquid across a room. The hand and cup move as one slow system, while the liquid adds fast wobbles on top. The novice tightens opposing muscles to stiffen the arm, and the expert stays relaxed. Stiffening is usually read as a crutch for stability, but I hypothesise that it is also a \emph{physical curriculum}. By filtering out fast dynamics, it lets the nervous system master the slow, dominant dynamics first, and then release stiffness as skill grows. If this is right, body tuning becomes a variable that a robot can exploit and a wearable device can coach.
+
+% This question sits in a gap between fields. Motor neuroscience studies how people move but rarely builds machines. Robotics builds machines but rarely asks how the body itself takes part in learning. Closing the gap needs nonlinear dynamics, learning-based control, and soft and cable-driven hardware working together, and these are the threads my career has built. My long-term vision is a \textbf{Physical and Embodied AI laboratory} that recovers the rules people use to tune their bodies (\emph{Understand AI}), turns those rules into safe learning controllers (\emph{Build AI}), and deploys them in wearable coaching devices and robots that handle soft materials (\emph{Leverage AI}).
+
+\section*{Research vision}
+% My research asks how the brain and the physical body work together to learn skilled movements, and how robots and wearable devices can exploit the same principles of embodied intelligence~[1]. Skilled movement depends on much more than moving a limb. Before and during a motion, the nervous system sets the physical state of the body, for example by stiffening a joint, so that the physics of the task does part of the work and simplifies what the brain must compute. In my work, I distinguish two kinds of motor commands. Tuning commands, which I refer to as MC T, do not move the limb themselves, but rather set joint stiffness, resistance to being displaced, damping, resistance to fast motion, and posture. Movement commands, which I refer as MC M, generate the actual motion and force. Crucially, MC T changes how the arm responds to MC M. 
+
+% Modern robotics and AI usually treat movement as a problem of trajectory generation, ignoring this physical tuning. In contrast, biological learners use MC T extensively. Novice surgeons and drummers co contract opposing muscles, stiffening their joints far more than experts~[2, 3]. Picture a novice carrying a cup of liquid across a room. The hand and cup move as one slow system, while the liquid adds fast, hard to predict wobbles on top. A novice tightens opposing muscles to stiffen the arm so the sloshing dies out quickly, whereas an expert remains relaxed. Though stiffening is traditionally read as a crutch for stability~[4], I hypothesise that it is also a physical curriculum. By filtering out fast dynamics, stiffening makes a task easier to learn by letting the nervous system master the slow, dominant dynamics first, before releasing stiffness in steps to expose the rest. Under this view, body tuning becomes a variable that a robot can exploit to learn and a wearable device can coach.
+
+% This question sits in a gap between fields. Motor neuroscience studies how people move but rarely builds hardware. Robotics builds machines but rarely asks how the body itself takes part in learning. Closing this gap requires nonlinear dynamics, learning based control, and soft and cable driven hardware working together. My long term vision is to establish a Physical and Embodied AI Laboratory at the University of Sydney that spans the School of Aerospace, Mechanical and Mechatronic Engineering and the School of Biomedical Engineering, alongside the Australian Centre for Field Robotics and the Sydney Biomedical Accelerator. My laboratory will recover the rules people use to tune their bodies, bridging the Understand AI theme, translate those rules into safe learning controllers, addressing the Build AI theme, and deploy them in wearable coaching devices and robots that handle soft materials, advancing the Leverage AI theme. Over the next five years, we will establish these tuning rules in healthy adults and use them to design cueing only wearable devices for stroke rehabilitation, where biological tuning is impaired and current motion assisting robots fail to promote lasting retention.
+
+My research asks how the brain and the body work together to learn a physical skill, and how robots and wearable devices can learn in the same way. Robots and AI systems usually focus on motion commands that generate force and trajectories. People learn differently because the nervous system also issues tuning commands that set joint stiffness, damping, and posture without moving the limb, letting body physics simplify what the brain must compute. Picture carrying a cup of coffee across a room. With a soft arm, slow cup sway and fast liquid slosh reach the learner together. A novice tightens opposing muscles to stiffen the arm so the fast wobble dies out quickly, while an expert stays relaxed. Stiffening is usually read as a crutch for stability, but I hypothesise that it is also a \emph{physical curriculum} that hides fast dynamics first and releases stiffness in steps as skill grows.
+
+If this holds, body tuning becomes a variable that a robot can exploit and a wearable device can coach without moving the arm, laying a foundation for stroke rehabilitation where tuning is impaired. This question sits in a gap between fields. Motor neuroscience studies how people move but rarely builds machines, while robotics builds machines but rarely asks how the body itself takes part in learning. Closing this gap unites nonlinear dynamics, learning based control, and soft and cable driven hardware. My long term vision is a \textbf{Physical and Embodied AI laboratory} that recovers the rules people use to tune their bodies (\emph{Understand AI}), turns them into safe learning controllers (\emph{Build AI}), and deploys them in wearable coaches and soft-material robots (\emph{Leverage AI}).
+
+
+\section*{Research contributions}
+My path to this question was not a straight line, but each stage built on the one before and added one capability the programme needs. The PhD taught me to model and control soft bodies. The CUHK postdoc added cable actuation, which is how muscles and tendons act. TransGP added learning from digital twins. Imperial brought these together around the human body. The work appears in \emph{Soft Robotics}, \emph{IEEE TIE}, \emph{IEEE TCST}, \emph{Mechanism and Machine Theory}, \emph{IEEE RA-L}, \emph{IEEE T-ASE} and \emph{IEEE/RSJ IROS}, and I have presented it in invited talks at the University of Oxford, Harvard University, Northeastern University and the World Robotics Conference.
+
+\textbf{Soft bodies and data-driven control (PhD, University of Auckland).} I designed RoSE, a pneumatic soft robotic esophagus for repeatable in vitro testing of stent radial force, migration and manometry~[1,\,2]. RoSE is cited as foundational biomimetic motility work in \emph{Nature Communications} (2026). I also contributed to the SoGut gastric simulator~[3]. Because soft bodies resist analytical modelling, I identified their governing equations with sparse machine learning~[4] and used the models for nonlinear model predictive control on hardware~[5], work cited in \emph{Annual Reviews in Control}. An earlier AI trajectory-generation study received a Best Paper Award at RiTA~[6]. RoSE showed me that a compliant body can carry out much of the work of a task, but it moved itself through fixed pneumatic chambers. To act on a human limb, I needed actuation that behaves like muscle and tendon.
+
+\textbf{Cable actuation around complex bodies (CUHK and \'{E}cole Centrale de Nantes).} Muscles act through tendons that wrap around bone, so assistive devices need cables that can do the same. I formulated kinematic and dynamic models of cable--object interference and wrapping around complex links~[7], and developed a tri-space reactive and iterative-learning controller for redundant multilink and hybrid cable robots under tension and interference limits~[8], validated on hardware at LS2N, Nantes. These models gave precise control of cable bodies, but showed that hand-built models stop scaling once the body or object becomes highly deformable, pointing me towards learning.
+
+\textbf{Sim-to-real learning for deformable objects (TransGP and HKU).} As Senior Research Engineer with Prof.\ Kazuhiro Kosuge, I co-led dual-arm fabric manipulation. We trained Graph Attention Networks on synthetic digital-twin data to estimate fabric state inside transformer-based imitation-learning policies, which then ran on a real dual-arm robot. This produced equal-first-author work on fabric flattening~[9] and contributions to stretchable-fabric sewing~[10] (oral at \emph{ICRA 2026}), fabric alignment~[11] and fabric destacking~[12]. The lesson is that synthetic data from a well-matched twin can stand in for scarce real data, which is exactly the problem with human motor data.
+
+\textbf{Human stiffness tuning and safe physical learning (Imperial College London).} These threads now meet in CASREx, the Horizon Europe Marie Sk\l{}odowska-Curie Fellowship (EUR~276,188) that I lead as sole PI with Prof.\ Thrishantha Nanayakkara. I built an antagonistic cable-driven elbow exosuit, a planar co-contraction manipulator and an instrumented cup-and-ball rail, each paired with digital twins in NVIDIA Isaac Sim and PyDrake. On these platforms I formulated safety filtering for imitation learning on series-elastic cable arms under co-contraction~[13]. The rail is the testbed for the curriculum hypothesis, and these platforms start the next stage of the programme.
+
+\section*{Future research agenda}
+My five-year agenda follows three connected directions. The first asks the scientific question, the second supplies the AI and simulation tools, and the third carries both into robots that handle deformable materials.
+
+\textbf{Direction 1. Physical information and stiffness-coaching wearables.} Using the cup-and-ball rail, surface EMG and maximum-entropy inverse optimal control, my group will recover the objective people use to set arm stiffness while learning. A recovered objective will be accepted only if it predicts behaviour under disturbances not seen in training. We will then embed it in lightweight textile cable exosuits (under 300~g) that give subtle pretension cues without moving the limb, so users learn the skill rather than rely on the device. Studies will begin with healthy adults in Years 1--3, followed by retention and transfer trials and clinical feasibility studies for post-stroke rehabilitation and surgical-skill training with partners at the Sydney Biomedical Accelerator in Years 4--5.
+
+\textbf{Direction 2. Cross-validated digital twins for safe motor learning.} Human motor data are scarce, noisy and costly to collect. My group will cross-check analytical multibody models in PyDrake against GPU physics in Isaac Sim, recalibrate both from short hardware trials, and embed control-barrier safety filters~[13]. This will let reinforcement and imitation learning be used safely in physical human--robot interaction, supplying the simulation backbone for Directions 1 and 3.
+
+\textbf{Direction 3. Morphological control of deformable biological and industrial systems.} Building on cable wrapping~[7,\,8] and learned deformable perception~[9--11], we will study how variable-stiffness continuum and dual-arm robots can use contact and compliance to handle soft tissue, medical implants and technical textiles, asking when a robot should stiffen or soften to make a deformable task easier to learn.
+
+\section*{Translation and impact}
+My research translates physical models and learning algorithms into healthcare, industrial and societal outcomes. In \textbf{medical technology and rehabilitation}, stent migration and swallow dysfunction are difficult to study reproducibly in patients; RoSE~[1,\,2] gave BvW Holding (NZD~39,000) a controlled benchtop standard for in vitro stent testing, reducing reliance on animal trials and informing subsequent biomimetic motility research (\emph{Nature Communications}, 2026). In upper-limb rehabilitation, large trials such as RATULS show that conventional trajectory-assisting robots do not consistently outperform usual care after stroke, where patients often can reach but cannot keep the arm stable when disturbed. By coaching stiffness regulation through lightweight, cue-only exosuits rather than driving the limb, my programme opens a low-cost pathway from laboratory motor-control science to clinic-to-home rehabilitation and surgical training. In \textbf{manufacturing and field robotics}, the dual-arm testbeds I co-led at TransGP~[9--12] translated mesh perception and imitation learning to industrial sewing, alignment, flattening and destacking of deformable textiles, while through the \textbf{European Talent Academy 2026} (Imperial, TU Munich, Politecnico di Milano) I co-developed \emph{SMART-MOLES}, an autonomous robot concept using a digital twin and onboard sensing to restore water infiltration in wildfire-affected soils. Across \textbf{open science and community engagement}, I accompany my papers with arXiv preprints, dedicated project websites and open code~[1,\,5,\,7--9,\,11], organise international workshops and seminars (\emph{IEEE ICMA 2025}; \emph{Imperial Robotics Seminar}, supported by an Imperial ECRI Community Fund grant), and engage the public as a panellist (\emph{`What My Robot Taught Me About Being Human'}) and live ball-and-cup exhibitor at \emph{Imperial Lates: Robots} (2026).
+
+\section*{Funding strategy}
+I lead the CASREx MSCA Fellowship as sole PI and secured BvW Holding industry funding (NZD~39,000) during my PhD. At Sydney, I will match each direction to the Australian funding landscape. For Directions 2 and 3, I will target \textbf{ARC Discovery Projects} in Years 1--2 and \textbf{ARC Linkage Projects} with automation and medical-technology partners in Years 2--4. For Direction 1, I will seek \textbf{NHMRC Ideas Grants}, the \textbf{Medical Research Future Fund} and the \textbf{NSW Health Medical Devices Fund} with clinical collaborators. Once the laboratory is established, I will apply for an \textbf{ARC Future Fellowship}, with international partners from Imperial, King's College London and HKU.
+
+\section*{Contribution to the School and Faculty}
+At the University of Sydney I will host the Physical and Embodied AI laboratory in the Faculty of Engineering, with a natural home in either the \textbf{School of Aerospace, Mechanical and Mechatronic Engineering (AMME)} or the \textbf{School of Biomedical Engineering}, and a direct bridge between them. In AMME, the programme adds human-centred physical AI to strengths in mechatronics, nonlinear dynamics, control and field robotics (including the Australian Centre for Field Robotics), and supplies a cable-actuation and digital-twin testbed for compliant manipulation. In Biomedical Engineering, it connects biosignal processing and biomechanics to wearable neuro-rehabilitation and medical devices, with clinical pathways through the Sydney Biomedical Accelerator. Across both schools, the platforms will feed research-led teaching in biomechatronics, control, mechatronics and robotics, where students train policies in simulation and test them safely on hardware. I have mentored three PhD researchers at HKU to publication~[9--11], co-supervise a PhD candidate at Auckland, and have supervised MEng and BEng placement students at Imperial and CUHK. Nominated for Imperial's 2026 \emph{Creating a Positive Research Environment Award}, I will build a collegiate, diverse and hardware-rich group that trains PhD and honours students around the question this statement began with: how bodies tune themselves to learn, and how machines can do the same.
+
+\vspace{-3pt}
+{\color{accent}\rule{\linewidth}{0.4pt}}\par
+{\fontsize{7.6}{8.9}\selectfont\setlength{\parskip}{0pt}
+\textbf{\color{accent}Selected publications}\ 
+[1]~D.~Bhattacharya \emph{et al.}, `RoSE: A robotic soft esophagus for endoprosthetic stent testing', \emph{Soft Robotics}, 2021.
+[2]~D.~Bhattacharya \emph{et al.}, `Testing and analysis of migration displacement of a flared stent deployed in an esophageal swallowing robot', \emph{M2VIP}, 2018.
+[3]~Y.~Dang \emph{et al.} (incl.\ D.~Bhattacharya), `SoGut: A soft robotic gastric simulator', \emph{Soft Robotics}, 2021.
+[4]~D.~Bhattacharya \emph{et al.}, `Sparse machine learning discovery of dynamic differential equation of an esophageal swallowing robot', \emph{IEEE TIE}, 2020.
+[5]~D.~Bhattacharya \emph{et al.}, `Nonlinear model predictive control of a robotic soft esophagus for endoprosthetic stent testing', \emph{IEEE TIE}, 2021.
+[6]~D.~Bhattacharya \emph{et al.}, `Artificial intelligence approach to the trajectory generation and dynamics of a soft robotic swallowing simulator', \emph{RiTA}, 2019 (Best Paper Award).
+[7]~D.~Bhattacharya \emph{et al.}, `Kinematic and dynamic modeling of cable-object interference and wrapping in complex geometrical-shaped CDPRs', \emph{Mechanism and Machine Theory}, 2025.
+[8]~D.~Bhattacharya \emph{et al.}, `Tri-space operational control of redundant multilink and hybrid CDPRs using an iterative-learning based reactive approach', \emph{IEEE TCST}, 2023.
+[9]~D.~Bhattacharya*, K.~Tang* \emph{et al.}, `RTFF: Random-to-target fabric flattening policy using dual-arm manipulator', \emph{IEEE/RSJ IROS}, 2026.
+[10]~B.~Jin*, A.~Kobayashi*, D.~Bhattacharya \emph{et al.}, `Automated straight-line sewing of stretchable fabrics with different lengths', \emph{IEEE RA-L}, 2025.
+[11]~W.~Dong, D.~Bhattacharya \emph{et al.}, `Robotic fabric alignment system for sewing using global-local weighted ICP', \emph{IEEE T-ASE}, 2026.
+[12]~W.~Dong, D.~Bhattacharya \emph{et al.}, `Precise top-layer fabric segmentation for fabric destacking with edge- and shape-aware deep networks', \emph{IEEE ICMA}, 2025.
+[13]~D.~Bhattacharya, `SFIL: Safety filtering for imitation learning on series-elastic cable arms under co-contraction', \emph{IEEE RA-L}, submitted, 2026. *Equal contribution.\par}
+
+\end{document}

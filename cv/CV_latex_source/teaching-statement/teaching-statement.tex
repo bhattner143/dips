@@ -1,0 +1,85 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=1.65cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+
+\setlength{\parskip}{3pt}
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}
+\titlespacing*{\section}{0pt}{5pt}{1pt}
+\pagestyle{plain}
+
+%% Position-specific: change these two lines (and write a new fit-*.tex) for each application.
+\newcommand{\positiontitle}{Lecturer (Level B), School of Biomedical Engineering, The University of Sydney}
+\newcommand{\fitparagraph}{fit-sydney-bme}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Teaching Statement}\\[2pt]
+Dr Dipankar Bhattacharya \quad|\quad \positiontitle
+\end{center}
+
+\section*{Introduction}
+I teach engineers to move confidently between models and physical systems. A successful student writes equations, builds simulations, tests on hardware, and explains why the three disagree. Over thirteen years across India, New Zealand, Hong Kong, and the UK, I have served as sole lecturer for nine units, graduate teaching assistant for DESE50012 Engineering Mathematics 2 at Imperial and four design and mechatronics units at Auckland, and supervisor for undergraduate through doctoral students. My expertise spans control theory, signal processing, robotics, mechatronics, and machine learning.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\small
+\begin{tabularx}{\textwidth}{@{}l X l l@{}}
+\toprule
+Institution and role & Units of study & Level & Students \\
+\midrule
+Imperial College London (2026--) & DESE50012 Engineering Mathematics 2 (GTA); DESE71002 Robotics Research Projects (guest lecture: simulation and control with PyDrake) & UG; Year 4 / MSc & -- \\
+CUHK, Postdoctoral Fellow (2021--24) & MAEG5090 Topics in Robotics & MSc / MPhil & $\sim$50 \\
+Univ.\ of Auckland, GTA (2017--20) & MECHENG 706 Mechatronics Design Projects, MECHENG 306 Sensing and Actuating Systems, ENGGEN 115 Engineering Design, ENGGEN 131 Engineering Computation & Years 1--4 & -- \\
+Galgotias Univ., Lecturer (2013--16) & Control Systems, Advanced Control Systems, Signals and Systems, Digital Signal Processing, Neural Networks and Fuzzy Control, Digital Electronics, Network Analysis, Electrical Measurement, Digital Control (postgraduate) & Years 2--4, PG & 60 / 20 \\
+\bottomrule
+\end{tabularx}
+\end{minipage}
+\end{center}
+
+\section*{Teaching Philosophy}
+My research studies how people learn motor skills. When novices first attempt a new movement, they often contract opposing muscles at the same time to stiffen the arm. This simplifies the problem while they learn its main dynamics. As they gain skill, they relax and move more freely. I teach engineering in the same way, and three principles guide my practice.
+
+\textbf{1. Start with structure, then gradually hand over control.} Novices learn more from worked examples than from open problems~\cite{sweller1988}, and support works best when it is withdrawn as learners become more capable~\cite{wood1976}. In my control units at Galgotias, I began each topic with a first-order system that students could solve by hand. We then moved on to second-order systems. Only after that did I ask students to place poles in simulation and predict the step response before running it. I follow the same pattern with my placement students at Imperial. We agree on their first weekly goals together, and by the end of the placement they set their own.
+
+Because I have studied and taught in four education systems, I expect students to arrive with very different preparation. I provide notes, recorded walkthroughs and runnable notebooks so that every student has a way in. I also set short, low-stakes checks early in each unit so that gaps appear before they become problems.
+
+\textbf{2. Assess what students can do, including when they use AI.} I follow the principle of constructive alignment~\cite{biggs1996}, so I write each learning outcome as something a student can demonstrate. One example is ``tune a controller for a cable-driven joint and justify the gains against a stability margin.'' I then design the activities and the assessment so that both require that same performance.
+
+I also separate secure assessment from open tasks, following the two-lane model developed at the University of Sydney~\cite{bridgeman2024}. Secure assessment includes live demonstrations and short oral examinations in which students explain their own designs. In open tasks, I expect and support the use of AI. Students may use it to draft code, build simulations or summarise literature. However, they must check every output against physics, unit tests and measured data, and they must explain how they used the tool. This is how I treat a digital twin in my own research. I see it as a hypothesis that needs to be tested.
+
+\textbf{3. Connect models to hardware, and make abstract ideas visible.} Active learning improves examination performance and reduces failure rates in STEM compared with lecturing alone~\cite{freeman2014}. Project-based learning links that activity to professional practice~\cite{mills2003}. I built my PyDrake lecture at Imperial around a working model that students changed during the session. In the laboratory, I ask students to predict a result, simulate it and then measure it on hardware. The gap between simulation and reality becomes the lesson.
+
+I also believe that a picture can say a thousand words. When teaching linear algebra, I draw vectors in $\mathbb{R}^2$, show span as the plane they fill, and animate what a transformation does to a grid, so that eigenvectors appear as directions that stretch but do not rotate. I use the same approach in control and signal processing, sketching Bode plots and block diagrams before coding them. I now use AI tools to generate diagrams and animations that I refine for lectures, but the principle remains: every student should be able to sketch the idea before writing the code.
+
+Feedback matters just as much as practice. It is most powerful when it tells students where they are going, how they are doing and what to do next~\cite{hattie2007}. While helping teams debug robots in MECHENG~706 at Auckland, I learned that a well-chosen question usually helps more than a direct answer. Midway through each semester, I collect short anonymous feedback and tell the class what I will change in response.
+
+\section*{Teaching Interests}
+\input{\fitparagraph}
+
+\section*{Mentoring and Outreach}
+I approach supervision as teaching where the student owns a real problem. At Imperial I am Assistant Supervisor for two Year~3 MEng placement students (Ben Surtees and Lijiangke Liu, April--September 2026) on exosuit R\&D. I co-supervise Chuanyun Ouyang, a PhD candidate at the University of Auckland. At HKU I mentored three PhD students in fabric robotics: Wenbo Dong's vision-based fabric alignment led to an IEEE T-ASE paper, Bingchen Jin co-authored our IEEE RA-L (2025) paper on automated sewing, and Kai Tang co-authored our IROS (2026) paper on dual-arm fabric flattening. At CUHK I supervised a Year~4 BEng placement student on a cable-driven vine robot for ceiling inspection. I also mentor a pre-college student in CAD, mechanical design and research skills for robotics projects such as a force-sensing gripper. Beyond supervision, I have volunteered with India's National Service Scheme in children's education and presented robotics through seminars (Dyson School, 2026) and conference workshops (IEEE ICMA 2025).
+
+\vspace{-4pt}
+{\footnotesize
+\renewcommand{\refname}{\normalsize References}
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{sweller1988} J.~Sweller, ``Cognitive load during problem solving: Effects on learning,'' \emph{Cognitive Science}, 12(2):257--285, 1988.
+\bibitem{wood1976} D.~Wood, J.~S.~Bruner and G.~Ross, ``The role of tutoring in problem solving,'' \emph{J.\ Child Psychology and Psychiatry}, 17(2):89--100, 1976.
+\bibitem{biggs1996} J.~Biggs, ``Enhancing teaching through constructive alignment,'' \emph{Higher Education}, 32(3):347--364, 1996.
+\bibitem{freeman2014} S.~Freeman \emph{et al.}, ``Active learning increases student performance in science, engineering, and mathematics,'' \emph{PNAS}, 111(23):8410--8415, 2014.
+\bibitem{mills2003} J.~E.~Mills and D.~F.~Treagust, ``Engineering education: Is problem-based or project-based learning the answer?'' \emph{Australasian J.\ Engineering Education}, 3(2):2--16, 2003.
+\bibitem{hattie2007} J.~Hattie and H.~Timperley, ``The power of feedback,'' \emph{Review of Educational Research}, 77(1):81--112, 2007.
+\bibitem{bridgeman2024} A.~Bridgeman, R.~Weeks and D.~Liu, ``Aligning our assessments to the age of generative AI,'' \emph{Teaching@Sydney}, The University of Sydney, 2024.
+\end{thebibliography}
+}
+
+\end{document}

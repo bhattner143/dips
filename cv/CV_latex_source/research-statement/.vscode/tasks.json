@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LaTeX: Dipankar_Bhattacharya_Research_Statement_v2.tex",
+      "type": "shell",
+      "command": "pdflatex -interaction=nonstopmode -halt-on-error Dipankar_Bhattacharya_Research_Statement_v2.tex && pdflatex -interaction=nonstopmode -halt-on-error Dipankar_Bhattacharya_Research_Statement_v2.tex",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": ["$latex"]
+    }
+  ]
+}
